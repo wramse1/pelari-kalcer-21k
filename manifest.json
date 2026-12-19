@@ -1,0 +1,24 @@
+{
+  "name": "Pelari Kalcer — 21K Coach",
+  "short_name": "Pelari Kalcer",
+  "description": "Aplikasi latihan Half Marathon 21,1 KM menuju 12 Juni 2027 (Lari, Gym, Kardio & Coach Raka).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1251ee",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
